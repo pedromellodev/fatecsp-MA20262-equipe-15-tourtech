@@ -1,0 +1,21 @@
+﻿ID_Calendario;Data;Mês;Trimestre;Ano;Período/Sazionalidade
+CAL001;01/01/2025;Janeiro;1º trimestre;2025;Alta temporada
+CAL002;01/02/2025;Fevereiro;1º trimestre;2025;Alta temporada
+CAL003;01/03/2025;Março;1º trimestre;2025;Média temporada
+CAL004;01/04/2025;Abril;2º trimestre;2025;baixa temporada
+CAL005;01/05/2025;Maio;2º trimestre;2025;Baixa temporada
+CAL006;01/06/2025;Junho;2º trimestre;2025;Média temporada
+CAL007;01/07/2025;Julho;3º trimestre;2025;Alta temporada
+CAL008;01/08/2025;Agosto;3º trimestre;2025;Alta temporada
+CAL009;01/09/2025;Setembro;3º trimestre;2025;Média temporada
+CAL010;01/10/2025;Outubro;4º trimestre;2025;Média temporada
+CAL011;01/11/2025;Novembro;4º trimestre;2025;Média temporada
+CAL012;01/12/2025;Dezembro;4º trimestre;2025;Alta temporada
+CAL013;01/01/2026;Janeiro;1º trimestre;2026;Alta temporada
+CAL014;01/02/2026;Fevereiro;1º trimestre;2026;Alta temporada
+CAL015;01/03/2026;Março;1º trimestre;2026;Média temporada
+CAL016;01/04/2026;Abril;2º trimestre;2026;Baixa temporada
+CAL017;01/05/2026;Maio;2º trimestre;2026;Baixa temporada
+CAL018;01/06/2026;Junho;2º trimestre;2026;Média temporada
+CAL019;01/07/2026;Julho;3º trimestre;2026;Alta temporada
+CAL020;01/08/2026;Agosto;3º trimestre;2026;Alta temporada
