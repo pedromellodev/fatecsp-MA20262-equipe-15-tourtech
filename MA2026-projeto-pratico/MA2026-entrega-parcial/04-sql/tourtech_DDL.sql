@@ -6,6 +6,7 @@ DROP TABLE IF EXISTS evento;
 DROP TABLE IF EXISTS avaliacao;
 DROP TABLE IF EXISTS calendario;
 DROP TABLE IF EXISTS hotelaria;
+DROP TABLE IF EXISTS rejeitados;
 DROP TABLE IF EXISTS evento_externo;
 DROP TABLE IF EXISTS turismo;
 DROP TABLE IF EXISTS stg_hotelaria;
@@ -30,7 +31,11 @@ CREATE TABLE localidade (
 CREATE TABLE hospedagem (  
     id_hospedagem TEXT NOT NULL PRIMARY KEY,  
     tipo_hospedagem TEXT NOT NULL,  
-    capacidade INTEGER 
+    id_localidade TEXT,  
+    capacidade INTEGER, 
+    FOREIGN KEY (id_localidade) 
+        REFERENCES localidade(id_localidade) 
+
 ); 
 
 CREATE TABLE evento (  
@@ -54,17 +59,16 @@ CREATE TABLE avaliacao (
 
 CREATE TABLE calendario (  
     data_ref TEXT NOT NULL PRIMARY KEY,  
-    id_calendario TEXT UNIQUE,  
+    data TEXT,
     ano INTEGER,  
-    mes_numero INTEGER,  
     mes TEXT,  
     trimestre TEXT,  
-    ano_mes TEXT,  
     sazonalidade TEXT 
 );
 
 CREATE TABLE hotelaria (
     id_hotelaria TEXT NOT NULL PRIMARY KEY,
+    cnpj TEXT,
     nome TEXT,
     sobre TEXT,
     qtd_Visitantes_mensais INTEGER,
@@ -79,6 +83,8 @@ CREATE TABLE hotelaria (
     FOREIGN KEY (id_avaliacao) 
         REFERENCES avaliacao(id_avaliacao) 
 );
+
+CREATE TABLE rejeitados (  id_registro TEXT,  problema TEXT );
 
 
 
@@ -107,7 +113,7 @@ CREATE TABLE evento_externo (
 
 CREATE TABLE turismo (  
     id_registro TEXT NOT NULL PRIMARY KEY,  
-    data_ref TEXT,  
+    data_ref TEX,
     id_localidade TEXT NOT NULL,  
     id_hospedagem TEXT,  
     id_evento TEXT,  
