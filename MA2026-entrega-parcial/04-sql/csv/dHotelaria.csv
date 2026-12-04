@@ -1,0 +1,21 @@
+﻿ID_Hotelaria;CNPJ;Nome;Sobre;Qtd_Visitantes_mensais;Qtd_avaliações;ID_Localidade;ID_Hospedagem;ID_Avaliacao
+HTL001;12345678000100;Hotel Mar Azul;Hotel próximo à praia, com foco em turismo familiar.;850;4,8;LOC001;HOS001;AVA001
+HTL002;12345678000101;Pousada das Hortênsias;Pousada de charme com experiências gastronômicas locais.;420;4,2;LOC002;HOS002;AVA002
+HTL003;12345678000103;Flat Central Park;Flat urbano voltado a estadias longas e viagens de trabalho.;610;3,9;LOC003;HOS003;AVA003
+HTL004;12345678000103;Eco Resort Pantanal;Resort com passeios guiados e atividades de natureza.;1120;4,6;LOC004;HOS004;AVA004
+HTL005;12345678000104;Pousada Dunas do Sol;Hospedagem próxima às dunas, ideal para férias.;530;4,1;LOC005;HOS005;AVA005
+HTL006;12345678000105;Hotel Vila Colonial;Hotel histórico com serviços para casais e famílias.;740;4,4;LOC006;HOS006;AVA006
+HTL007;12345678000106;Refúgio da Serra;Chalés em área de montanha, com trilhas e lareira.;260;3,7;LOC007;HOS007;AVA007
+HTL008;12345678000107;Pousada Cataratas;Pousada com fácil acesso às Cataratas.;980;4,9;LOC008;HOS008;AVA008
+HTL009;12345678000108;Resort Porto das Águas;Resort com lazer completo e estrutura para eventos.;1580;4,3;LOC009;HOS009;AVA009
+HTL010;12345678000109;Jalapão Eco Lodge;Lodge com roteiros de aventura e ecoturismo.;390;4,0;LOC010;HOS010;AVA010
+HTL011;12345678000110;Noronha Vista Mar;"Pousada com vista para o mar; mergulho e passeios.";690;4,7;LOC011;HOS011;AVA011
+HTL012;12345678000111;Hotel Águas Claras;Hotel com piscina e acesso a atrativos naturais.;920;3,5;LOC012;HOS012;AVA012
+HTL013;12345678000112;Pousada Rio Formoso;Pousada especializada em turismo de rios e flutuação.;470;4,6;LOC013;HOS013;AVA013
+HTL014;12345678000113;Costa Norte Suites;Flat com cozinha compacta e estrutura executiva.;810;4,2;LOC014;HOS014;AVA014
+HTL015;12345678000114;Hotel Tiradentes;Hotel em edifício histórico, próximo ao centro.;560;4,8;LOC015;HOS015;AVA015
+HTL016;12345678000115;Belém Garden Hotel;Hotel com foco em turismo cultural e negócios.;1030;3,9;LOC016;HOS016;AVA016
+HTL017;12345678000116;Pousada Cerrado Vivo;Pousada com experiências no cerrado e observação de aves.;310;4,5;LOC017;HOS017;AVA017
+HTL018;12345678000117;Resort Praia Dourada;Resort de praia com pacotes para famílias.;1420;4,1;LOC018;HOS018;AVA018
+HTL019;12345678000118;Fazenda Vale Verde;Hotel fazenda com atividades rurais e gastronomia.;450;4,4;LOC019;HOS019;AVA019
+HTL020;12345678000119;Amazonas Business Hotel;Hotel urbano para visitantes e viajantes corporativos.;1180;4,0;LOC020;HOS020;AVA020
