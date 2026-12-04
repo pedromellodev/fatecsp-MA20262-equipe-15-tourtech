@@ -11,7 +11,7 @@
 | Arthur Ciol Calixto Cid | Design, prototipação e banco de dados SQL |
 | Felipe Prais Almeida | Modelagem com Power Query e DAX |
 | Pedro Bispo | Automação VBA e engenharia de dados |
-| Pedro Henrique Mello | APIs e desenvolvimento Python |
+| Pedro Henrique Mello | APIs e Desenvolvimento Python |
 | Pedro Henrique Pacheco | Documentação e desenvolvimento Python |
 
 ---

@@ -1,0 +1,21 @@
+﻿ID_Evento;Nome;Tipo;ID_Localidade;Data_Inicio;Data_Fim
+EVE001;Festival de Inverno de Gramado;Cultural;LOC001;05/01/2025;07/01/2025
+EVE002;Festival do Camarão;Gastronômico;LOC002;06/06/2026;09/06/2026
+EVE003;Réveillon na Praia;Comemorativo;LOC003;07/11/2025;11/11/2025
+EVE004;Festival de Música da Chapada;Cultural;LOC004;08/04/2026;13/04/2026
+EVE005;Festival do Pantanal;Cultural;LOC005;09/09/2025;11/09/2025
+EVE006;Festa do Peixe;Gastronômico;LOC006;10/02/2026;13/02/2026
+EVE007;FLIP - Festa Literária Internacional;Cultural;LOC007;11/07/2025;15/07/2025
+EVE008;Temporada de Inverno;Turismo;LOC008;12/12/2026;17/12/2026
+EVE009;Natal de Luz;Comemorativo;LOC009;13/05/2025;15/05/2025
+EVE010;Festival de Verão;Música;LOC010;14/10/2026;17/10/2026
+EVE011;Expedição Jalapão;Esportivo;LOC011;15/03/2025;19/03/2025
+EVE012;Festival Gastronômico de Noronha;Gastronômico;LOC012;16/08/2026;21/08/2026
+EVE013;Festival de Ecoturismo;Esportivo;LOC013;17/01/2025;19/01/2025
+EVE014;Maratona Cultural;Cultural;LOC014;18/06/2026;21/06/2026
+EVE015;Festival de Cinema;Cultural;LOC015;19/11/2025;23/11/2025
+EVE016;Círio de Nazaré;Religioso;LOC016;20/04/2026;25/04/2026
+EVE017;Encontro de Culturas Tradicionais;Cultural;LOC017;21/09/2025;23/09/2025
+EVE018;Carnaval de Porto Seguro;Comemorativo;LOC018;22/02/2026;25/02/2026
+EVE019;Festival Vale do Café;Música;LOC019;05/07/2025;09/07/2025
+EVE020;Festival de Parintins (programação regional);Cultural;LOC020;06/12/2026;11/12/2026

@@ -1,0 +1,63 @@
+// 1) Quantidade de registros (SQL: SELECT COUNT(*) FROM vw_turismo_analitico;)
+EVALUATE
+ROW(
+    "Quantidade de Registros",
+    COUNTROWS('vw_turismo_analitico')
+)
+
+// 2) Total de visitantes (SQL: SELECT SUM(quantidade_visitantes) FROM vw_turismo_analitico;)
+EVALUATE
+ROW(
+    "Total de Visitantes",
+    SUM('vw_turismo_analitico'[quantidade_visitantes])
+)
+
+// 3) Total de ocupantes (SQL: SELECT SUM(quantidade_ocupantes) FROM vw_turismo_analitico;)
+EVALUATE
+ROW(
+    "Total de Ocupantes",
+    SUM('vw_turismo_analitico'[quantidade_ocupantes])
+)
+
+// 4) Capacidade total (SQL: SELECT SUM(capacidade_disponivel) FROM vw_turismo_analitico;)
+EVALUATE
+ROW(
+    "Total de Capacidade",
+    SUM('vw_turismo_analitico'[capacidade_disponivel])
+)
+
+// 5) Taxa geral ponderada de ocupação (SQL: SUM(ocupantes) / SUM(capacidade))
+EVALUATE
+ROW(
+    "Taxa Geral de Ocupacao",
+    DIVIDE(
+        SUM('vw_turismo_analitico'[quantidade_ocupantes]),
+        SUM('vw_turismo_analitico'[capacidade_disponivel]),
+        0
+    )
+)
+
+// 6) Total de avaliações (SQL: SELECT SUM(quantidade_avaliacoes) FROM vw_turismo_analitico;)
+EVALUATE
+ROW(
+    "Total de Avaliacoes",
+    SUM('vw_turismo_analitico'[quantidade_avaliacoes])
+)
+
+// 7) Média de notas (SQL: AVG nota, com conversão numérica necessária no SQLite se nota estiver como TEXT)
+EVALUATE
+ROW(
+    "Media das Notas",
+    AVERAGE('vw_turismo_analitico'[nota])
+)
+
+// 8) Tabela de conferência por registro: nota e contagem de avaliações
+EVALUATE
+SELECTCOLUMNS(
+    'vw_turismo_analitico',
+    "ID", 'vw_turismo_analitico'[id_registro],
+    "Destino", 'vw_turismo_analitico'[destino],
+    "Nota", 'vw_turismo_analitico'[nota],
+    "Quantidade de Avaliacoes", 'vw_turismo_analitico'[quantidade_avaliacoes]
+)
+
